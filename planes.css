@@ -1,0 +1,160 @@
+
+
+html, body{
+  margin: 0;
+  padding: 0;
+  height: auto;
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  color: #222;
+}
+
+/* CONTENEDOR CENTRAL */
+.contenedor{
+  width: min(1000px, 92%);
+  margin: 40px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.12);
+}
+
+/* TÍTULO */
+.titulo{
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* TABLA DE PLANES */
+.centrartabla{
+  margin: 0 auto 40px auto;
+  border-spacing: 25px;
+}
+
+/* TARJETA PLAN */
+.plan{
+  width: 260px;
+  padding: 20px;
+  text-align: center;
+  background: #fafafa;
+  border: 2px solid #ddd;
+  border-radius: 14px;
+}
+
+/* PLAN DESTACADO */
+.plan.destacado{
+  border-color: #d90000;
+  background: #fff5f5;
+}
+
+/* PRECIO */
+.precio{
+  display: block;
+  font-size: 22px;
+  margin: 10px 0;
+  color: #d90000;
+}
+
+/* BOTÓN */
+.btn{
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #d90000;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+/* BLOQUES INFORMATIVOS */
+.bloque{
+  width: 100%;
+  margin-bottom: 25px;
+  background: #fafafa;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 20px;
+}
+
+/* TÍTULOS DE BLOQUE */
+.bloque h2{
+  margin-top: 0;
+  color: #d90000;
+}
+
+/* FAQ */
+.pregunta{
+  font-weight: bold;
+  margin-top: 15px;
+}
+
+.respuesta{
+  margin-left: 10px;
+  color: #444;
+}
+
+/* CONTACTO */
+.contacto{
+  text-align: center;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px){
+  .centrartabla tr{
+    display: block;
+  }
+
+  .plan{
+    width: 100%;
+    margin-bottom: 20px;
+  }
+}
+
+footer {
+    background-color: rgba(36, 34, 34, 0.781);
+      color: white;
+    }
+    .td{
+        color: white;
+
+    }
+    .th{
+        color: white;
+        
+    }
+
+    .tablapie {
+     margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+    display: table;
+      border-spacing: 10px;
+    }
+    .bottones{
+    background-color: red;
+    color: white;
+    width: 100px;
+    height: 50px;
+    margin-right: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    text-align: center;
+}
+
+.centrar{
+    text-align: center;
+
+         
+    }
+
+    .tabla {
+     margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+    display: table;
+      border-spacing: 40px;
+}
+

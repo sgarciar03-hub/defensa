@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>planes pagar</title>
+    <link rel="stylesheet" href="pagina.css">
+</head>
+<body>
+    <form method="get" autocomplete="on">
+        <fieldset>
+            <legend>Registro</legend>
+            Usuario: <input type="text" placeholder="Pepito"><br></br>
+             Contraseña: <input type="password" placeholder="Introduce tu contraseña" size="15"><br><br>
+             Repetir Contraseña: <input type="password" placeholder="Introduce tu contraseña" size="15" ><br><br>
+            Email: <input type="email" value="@gmail.com" spellcheck="true"><br></br>
+            Telefono: <input type="tel" placeholder="+XX XXX XXXXXX"><br></br>
+            Seleccionar Plan:
+            <select name="plan" required>
+            <option value="">-- Elige un plan --</option>
+            <option value="basico">Básico</option>
+            <option value="intermedio">Intermedio</option>
+            <option value="avanzado">Avanzado</option>
+        </select>
+        <br><br>
+        Método de Pago:
+        <select name="pago" required>
+            <option value="">-- Selecciona método --</option>
+            <option value="tarjeta">Tarjeta de crédito</option>
+            <option value="paypal">PayPal</option>
+        </select>
+        <br><br>
+        <input type="checkbox" name="terminos" required>
+        Acepto los Términos y Condiciones
+        <br><br>
+
+        <input type="submit" value="Enviar">
+        </fieldset>
+
+    </form>
+</body>
+</html>

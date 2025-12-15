@@ -1,0 +1,75 @@
+.tabla{
+  width: 100%;
+  max-width: 1100px;
+  margin: 20px auto;
+  border-collapse: separate;
+  border-spacing: 22px;
+  text-align: center;
+}
+
+/* RESET: por defecto NO queremos cajitas en todas las celdas */
+.tabla th,
+.tabla td{
+  background: transparent;
+  border: 0;
+  padding: 8px 10px;
+  vertical-align: top;
+  border-radius: 0;
+}
+
+/* SOLO la primera fila (la de las imágenes) será “tarjeta” */
+.tabla tr:first-child td{
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 14px;
+  padding: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,.06);
+  transition: transform .15s ease, box-shadow .15s ease;
+
+}
+
+
+.mapa{
+    width: 600px;
+    height: 1100px;
+    float: left;
+    border-radius: 20px;
+}
+
+footer {
+    background-color: rgba(36, 34, 34, 0.781);
+      color: white;
+    }
+    .td{
+        color: white;
+
+    }
+    .th{
+        color: white;
+        
+    }
+
+    .tablapie {
+     margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+    display: table;
+      border-spacing: 10px;
+    }
+    .centrar{
+    text-align: center;
+
+         
+    }
+
+    .bottones{
+  padding: 12px 18px;
+  border-radius: 999px;
+  border: 0;
+  background: #e60000;
+  color: #fff;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 18px rgba(0,0,0,.12);
+  transition: transform .15s ease, opacity .15s ease;
+}

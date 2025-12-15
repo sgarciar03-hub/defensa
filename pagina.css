@@ -1,0 +1,290 @@
+.tabla {
+     margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+    display: table;
+      border-spacing: 40px;
+}
+
+.centrar{
+    text-align: center;
+
+         
+    }
+
+    body {
+        color:rgb(0, 0, 0); 
+       font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; 
+    background-color: rgba(255, 255, 255, 0.781);
+      
+    }
+   .imagen{
+     display: block;
+    margin-left: auto;
+    margin-right: auto;
+   } 
+
+    
+    footer {
+    background-color: rgba(36, 34, 34, 0.781);
+      color: white;
+    }
+    .td{
+        color: white;
+
+    }
+    .th{
+        color: white;
+        
+    }
+
+    .tablapie {
+     margin-left: auto !important;
+    margin-right: auto !important;
+    float: none !important;
+    display: table;
+      border-spacing: 10px;
+    }
+
+    .bottones{
+    background-color: red;
+    color: white;
+    width: 100px;
+    height: 50px;
+    margin-right: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    text-align: center;
+}
+
+form {
+    width: 40%;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Fieldsets */
+fieldset {
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+/* Títulos de fieldset */
+legend {
+    padding: 0 10px;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Labels */
+label {
+    display: inline-block;
+    width: 140px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+
+a{ text-decoration:none; }
+
+.banner{
+  background:#111;
+  color:white;
+  background-image:url("imagenes/banner-entreno.jpg");
+  background-size:cover;
+  background-position:center;
+}
+
+.bannerText{
+  padding:60px 20px;
+  background:rgba(0,0,0,0.55);
+}
+
+.contenedor{
+  background:white;
+  margin-top:25px;
+  border-radius:12px;
+  padding:20px;
+}
+
+h2{ color:#d90000; margin:0; }
+
+.caja{
+  background:#fafafa;
+  border:1px solid #ddd;
+  border-radius:10px;
+  padding:12px;
+  vertical-align:top;
+}
+
+.chip{
+  display:inline-block;
+  border:1px solid #ddd;
+  padding:8px 12px;
+  border-radius:20px;
+  margin:4px 4px 0 0;
+  color:#222;
+  background:white;
+}
+
+.card{
+  background:white;
+  border:1px solid #eee;
+  border-radius:12px;
+  padding:12px;
+  vertical-align:top;
+  text-align:center;
+}
+
+.card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+.nivel{
+  color:white;
+  font-weight:bold;
+  border-radius:20px;
+  padding:5px 10px;
+  display:inline-block;
+  margin:10px 0;
+  font-size:12px;
+}
+
+.n1{ background:#27ae60; }
+.n2{ background:#2d9cdb; }
+.n3{ background:#eb5757; }
+
+.btn{
+  display:inline-block;
+  background:#ff2b2b;
+  color:white;
+  padding:10px 16px;
+  border-radius:20px;
+  font-weight:bold;
+}
+.body{
+  margin:0;
+  font-family: Arial, Helvetica, sans-serif;
+  background:#f2f2f2;
+  color:#222;
+}
+
+/* títulos */
+.titulo-principal{
+  margin: 30px 0 8px;
+  text-align:center;
+  font-size: 34px;
+}
+
+.subtitulo{
+  text-align:center;
+  margin: 0 0 18px;
+  color:#555;
+}
+
+/* tablas */
+.tabla-centrada{
+  background:white;
+  border-collapse: collapse;
+  margin: 18px auto;
+  border-radius: 14px;
+  overflow: hidden; /* para que el border-radius funcione */
+  width: 70%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.10);
+}
+
+.tabla-borde{
+  border: 1px solid #e3e3e3;
+}
+
+.cabecera{
+  background:#f0f0f0;
+  padding: 14px;
+  text-align:center;
+  font-weight: bold;
+}
+
+.celda{
+  padding: 12px 14px;
+}
+
+/* imagen */
+.imagen-rutina{
+  width: 85%;
+  max-width: 700px;
+  border-radius: 14px;
+  display:block;
+  margin: 10px auto;
+}
+
+/* lista */
+.lista{
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.6;
+}
+
+/* selects */
+.select{
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+/* botón */
+.boton{
+  background:#ff2b2b;
+  color:white;
+  border:none;
+  padding: 14px 30px;
+  font-size: 16px;
+  border-radius: 999px;
+  cursor:pointer;
+  font-weight:bold;
+}
+
+.boton:hover{
+  background:#ff5555;
+}
+
+.plan {
+    border: 2px solid #ccc;      /* el recuadro */
+    padding: 20px;
+    width: 250px;
+    text-align: center;
+    vertical-align: top;
+    border-radius: 10px;         /* esquinas redondeadas */
+}
+
+.imagen-app{
+  width: 300px;
+  height: 700px;
+}
+
+.tabla-app{
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn{
+  display: inline-block;
+  margin-top: 12px;
+  padding: 10px 18px;
+  background: #2d417f;
+  color: white;
+  text-decoration: none;
+  border-radius: 999px;
+  font-weight: bold;
+  width: 460px;
+}
